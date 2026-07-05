@@ -1,0 +1,3 @@
+WORKER_PROMPT_VERSION = "worker-v1.0"
+
+VERIFIER_PROMPT_VERSION = "verifier-v1.0"

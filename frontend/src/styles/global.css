@@ -1,0 +1,162 @@
+@import "./variables.css";
+@import "./layout.css";
+@import "./components.css";
+@import "./utilities.css";
+@import "./theme.css";
+
+
+
+:root {
+
+    /* ===== Brand Colors ===== */
+
+    --primary: #F97352;
+    --primary-hover: #EA6A49;
+
+    /* ===== Backgrounds ===== */
+
+    --background: #FFF9F5;
+    --surface: #FFFFFF;
+
+    /* ===== Text ===== */
+
+    --heading: #1F2937;
+    --text: #374151;
+    --muted: #6B7280;
+
+    /* ===== Borders ===== */
+
+    --border: #F3E7DE;
+
+    /* ===== Status ===== */
+
+    --success: #16A34A;
+    --warning: #F59E0B;
+    --danger: #DC2626;
+
+    /* ===== Radius ===== */
+
+    --radius: 18px;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family:
+        Inter,
+        "Segoe UI",
+        sans-serif;
+
+    background: var(--background);
+
+    color: var(--text);
+
+}
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+button {
+
+    font-family: inherit;
+
+}
+
+input {
+
+    font-family: inherit;
+
+}
+textarea,
+select {
+    outline: none;
+}
+
+.page {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 36px;
+
+}
+
+.page-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+
+}
+
+.page-grid-two {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 24px;
+
+}
+
+@media (max-width: 1400px) {
+
+    .page-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .page-grid-two {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .page-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+.section-title {
+
+    color: var(--primary);
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+}

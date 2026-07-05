@@ -1,0 +1,19 @@
+.page {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 24px;
+
+}
+
+.page-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(270px,1fr));
+
+    gap: 24px;
+
+}

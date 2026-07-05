@@ -1,0 +1,44 @@
+:root {
+
+    /* ========= Brand ========= */
+
+    --primary: #F47C54;
+    --primary-hover: #E66A43;
+
+    /* ========= Backgrounds ========= */
+
+    --page-bg: #F8F3EC;
+    --surface: #FFFDF9;
+
+    /* ========= Text ========= */
+
+    --heading: #1F2937;
+    --text: #374151;
+    --muted: #6B7280;
+
+    /* ========= Borders ========= */
+
+    --border: #E8DED3;
+
+    /* ========= Status ========= */
+
+    --success: #16A34A;
+    --warning: #D97706;
+    --danger: #DC2626;
+    --info: #2563EB;
+
+    /* ========= Radius ========= */
+
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+
+    /* ========= Shadows ========= */
+
+    --shadow-card:
+        0 8px 28px rgba(0,0,0,.06);
+
+    --shadow-hover:
+        0 16px 40px rgba(0,0,0,.08);
+
+}

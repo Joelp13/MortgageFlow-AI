@@ -1,0 +1,9 @@
+{
+    "record_id": "application_id",
+    "owner": "loan_officer",
+    "category": "mortgage_type",
+    "amount": "loan_amount",
+    "deadline": "deadline",
+    "notes": "application_notes",
+    "source_type": "source_type"
+}
